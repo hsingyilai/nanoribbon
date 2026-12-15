@@ -4,6 +4,22 @@ MATLAB scripts for the electronic structure of graphene and graphene nanoribbons
 
 Written by Hsing-Yi Lai during a summer 2019 research internship at the Institute of Atomic and Molecular Sciences (IAMS), Academia Sinica, advised by Dr. Mei-Yin Chou.
 
+## Band structures
+
+Nearest-neighbor p<sub>z</sub> tight-binding bands of four infinite ribbons, computed with the scripts in `ribbon_bands/`:
+
+| Zigzag, N = 20 | Armchair, N = 20 | Cove-edged | 13-AGNR |
+|:---:|:---:|:---:|:---:|
+| <img src="figures/zigzag_bands.png" height="260" alt="Band structure of a zigzag ribbon with a flat band at zero energy"> | <img src="figures/armchair_bands.png" height="260" alt="Band structure of a gapless armchair ribbon"> | <img src="figures/cove_bands.png" height="260" alt="Band structure of a cove-edged ribbon with a gap around zero energy"> | <img src="figures/13agnr_bands.png" height="260" alt="Band structure of the 13-atom-wide armchair ribbon with its band gap marked"> |
+| [`zigzageven.m`](ribbon_bands/zigzageven.m) | [`armchaireven.m`](ribbon_bands/armchaireven.m) | [`cove3ribbon.m`](ribbon_bands/cove3ribbon.m) | [`N13AGNRband.m`](ribbon_bands/N13AGNRband.m) |
+
+- **Zigzag:** the flat band at zero energy comes from states localized on the two edges.
+- **Armchair:** this width has no band gap in the model. The script is saved with `N=4`; set `N=20` to reproduce the plot.
+- **Cove-edged:** the gap is about 0.55 eV. The plot stops at 2 eV, so the highest bands are not shown.
+- **13-AGNR:** the gap is about 0.71 eV. This is the ribbon studied in `end_states/` and `topology/`.
+
+The hopping energy is −3 eV for the first two plots and −2.7 eV for the others. Here a<sub>0</sub> is the carbon–carbon distance and d is the length of the unit cell.
+
 ## Getting started
 
 Requires MATLAB R2016b or later. No toolboxes are needed.
