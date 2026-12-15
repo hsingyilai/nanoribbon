@@ -1,0 +1,10 @@
+# MATLAB autosaves and saved results
+*.asv
+*.m~
+*.mat
+*.fig
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
